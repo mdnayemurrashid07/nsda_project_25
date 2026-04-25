@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio (Nayem)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <header class="text-center fw-bold bg-body-tertiary">
+      <h1>My Portfolio</h1>
+    </header>
+    <navber>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+           <a class="navbar-brand" href="#">Navbar</a>
+           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+             <span class="navbar-toggler-icon"></span>
+           </button>
+           <div class="collapse navbar-collapse" id="navbarNav">
+             <ul class="navbar-nav">
+               <li class="nav-item">
+                 <a class="nav-link active" aria-current="page" href="#">Home</a>
+               </li>
+               <li class="nav-item">
+                 <a class="nav-link" href="#">About</a>
+               </li>
+               <li class="nav-item">
+                 <a class="nav-link" href="#">Contact</a>
+               </li>
+               <li class="nav-item">
+                 <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+               </li>
+             </ul>
+           </div>
+        </div>
+      </nav>
+
+    </navber>
+    <section>
+      <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Images/Banner.jpg" class="d-block w-100" style="height: 1000px;" alt="Banner">
+          </div>
+          <div class="carousel-item">
+            <img src="Images/Banner.jpg" class="d-block w-100" style="height: 1000px;" alt="Banner">
+          </div>
+          <div class="carousel-item">
+            <img src="Images/Banner.jpg" class="d-block w-100" style="height: 1000px;" alt="Banner">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+    <section class="mt-5">
+      <div class="container">
+      <h1 class="text-center fw-bold">About Section</h1>
+      <p class="text-center mt-5">
+        Md. Nayemur Rashid is a dedicated and results-driven full stack web developer currently working at Creative IT, where he contributes his expertise to building dynamic, scalable, and user-friendly web applications. With a strong foundation in both front-end and back-end technologies, he has developed a well-rounded skill set that enables him to handle complete project lifecycles—from conceptualization and design to development, deployment, and maintenance. Nayemur is proficient in modern JavaScript frameworks, responsive design principles, and server-side technologies, allowing him to create seamless digital experiences that meet both client and user expectations. His approach to development emphasizes clean, efficient code, performance optimization, and continuous learning to stay aligned with evolving industry standards. At Creative IT, he has been involved in collaborative projects where teamwork, communication, and problem-solving play a critical role, and he consistently demonstrates the ability to adapt quickly and deliver under pressure. Beyond technical expertise, Nayemur is passionate about innovation and strives to integrate creative solutions into his work, ensuring that every project he handles stands out in both functionality and design. He is also keen on exploring emerging technologies and improving his skills, which reflects his commitment to personal and professional growth. Known for his reliability and attention to detail, he takes pride in writing maintainable code and building applications that are not only functional but also scalable for future needs. His enthusiasm for web development goes beyond just completing tasks; he aims to create meaningful digital products that provide value to users and businesses alike. With a forward-thinking mindset and a strong work ethic, Md. Nayemur Rashid continues to grow as a developer, contributing positively to his team and the broader tech community while shaping his career in the ever-evolving world of web development.
+      </p>
+      </div>
+    </section>
+    <section class="mt-5">
+      <h1 class="text-center fw-bold">Contact Us</h1>
+      <div class="container">
+        <form class="row g-3 needs-validation" novalidate>
+          <div class="col-md-6">
+            <label for="exampleInputName1" class="form-label">Name</label>
+            <input type="text" class="form-control" id="exampleInputName1" aria-describedby="nameHelp" required>
+            <div id="nameHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="validationCustom01" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required>
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+              <label class="form-check-label" for="invalidCheck">
+                Agree to terms and conditions
+              </label>
+              <div class="invalid-feedback">
+                You must agree before submitting.
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-primary" type="submit">Submit form</button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  </body>
+</html>
